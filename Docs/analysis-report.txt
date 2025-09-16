@@ -1,0 +1,21 @@
+Analysis Report - Java Syntax Handson
+
+
+1. Analisis Error:
+int 2number = 10;
+Masalah Variable tidak dibolehi atau diawali dengan angka
+Perbaikan : Ganti nama variable agar tidak dimulai dengan angka
+Masalah: Spasi tidak diperbolehkan di nama variabel
+Masalah: class adalah keyword dalam Java, tidak boleh digunakan sebagai nama variabel
+Masalah: tidak ada titik koma (;) di akhir baris
+
+2. Naming Convention
+public class StudentData {}
+public interface UserService {}
+
+int studentAge;
+String firstName;
+double nilaiRata;
+
+public static final int MAX_SCORE = 100;
+public static final String APP_NAME = "MyApp";
